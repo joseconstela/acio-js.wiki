@@ -3,4 +3,4 @@
  - [[Flow|Library-flow]]
  - [[How to embed it|Embedding-the-library]]
  - [[Debugging|Embedding-the-library#debugging]]
-- [[Resources & readings|Readings]]
+- [[Resources & readings|Resources-and-readings]]
