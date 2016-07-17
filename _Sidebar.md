@@ -4,6 +4,8 @@
  - [[Flow|Library-flow]]
  - [[How to embed it|Embedding-the-library]]
  - [[Debugging|Embedding-the-library#debugging]]
+ - [[Available methods|Library available methods]]
 - [[Jobs Server]]
+ - [[Creating jobs]]
 - [[Management panel]]
 - [[Resources and readings]]
