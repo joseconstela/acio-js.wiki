@@ -8,30 +8,15 @@
 ```
 
 # Debugging
-```
-aciojs.debug(function(d) {
-  if (!!d.text) {
-    $('pre').append( '['+d.source.toUpperCase()+'] ' + d.text + '\n');
-  }
 
-  if(d.source === 'worker') {
-    var p = $('.processor.p-' + d.data.workerId);
+Acio.js library provides a method (```debug```) to set your own debugging handling function.
 
-    var j = Jobs.findOne(d.data.jobId);
+The call for the function will contain one object as its only parameter, containing:
 
-    $('.job', p)
-      .html('')
-      .append(
-        $('<a>')
-          .attr('href', '/jobs/' + d.data.jobId + '/results')
-          .text(j ? j.name : '')
-        );
+|Parameter||Type|Description|Example|
+|---|---|---|---|---|
+|source||string|Name of the Acio.js component triggering the debug.|```worker```, ```core```, ```socket```, ```storage```|
+|text||string|Debug message||
+|data|optional|object|Additional information related to the debugged event|For a worker job result: ```{jobId:'xyz', result: {}, workerId: 4}```|
 
-    $('.last-result', p).text(d.data.result.data);
-
-    var t = $('.total-results', p).text();
-    $('.total-results', p).text((parseInt(t) || 0)+1);
-  }
-
-});
-```
+Check for [aciojs-panel/demo](https://github.com/joseconstela/acio-js-panel/blob/master/client/modules/demo/templates.html) for a real example.
