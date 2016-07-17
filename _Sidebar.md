@@ -5,4 +5,5 @@
  - [[How to embed it|Embedding-the-library]]
  - [[Debugging|Embedding-the-library#debugging]]
 - [[Jobs Server]]
+- [[Management panel]]
 - [[Resources and readings]]
