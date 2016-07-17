@@ -1,5 +1,7 @@
 # What happens on the browser?
 
+This page describes what happens in the final user browser, when it loads a page where the Acio.js library has been embedded.
+
 1. Acio.js gets loaded.
 2. The browser calls for `load` method, providing the jobs server endpoint.
 3. Acio.js cheks for indexedDB availibity, and creates the database in the browser if needed.
