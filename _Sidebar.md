@@ -1,5 +1,5 @@
 - [[Home]]
- - [[Technology overview|wiki#technologies-overview]]
+ - [[Technology overview|Home#technologies-overview]]
 - [[Client]] (the js library)
  - [[Flow|Library-flow]]
  - [[How to embed it|Embedding-the-library]]
