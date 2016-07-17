@@ -30,6 +30,7 @@ cd ~/aciojs/acio-js-panel; meteor --settings settings.json
 Guide not available, yet.
 
 # Creating the first job
+Open the management panel in your browser. By default, MeteorJS should be running at [localhost:3000](http://localhost:3000)
 
 # Executing the job
 
