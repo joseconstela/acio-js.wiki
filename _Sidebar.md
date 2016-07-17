@@ -1,4 +1,4 @@
 - [[Home|Home]]
-- Library
+- Client (the js library)
  - [[Flow|Library-flow]]
  - [[How to embed it|Embedding-the-library]]
