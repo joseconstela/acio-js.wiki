@@ -40,4 +40,8 @@ Go back to the job's listing page and click on ```Start``` on your new job.
 
 # Executing the job
 
+At this moment, whenever a browser loads the library, and it points to your jobs server, your job will start executing and you will start getting the first results.
+
+The management panel already have the library embedded, so to make it start working simply visit the ```Demo``` page.
+
 # Collecting results
