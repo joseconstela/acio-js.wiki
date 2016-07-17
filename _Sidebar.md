@@ -1,1 +1,4 @@
-[[Home|Home]]
+- [[Home|Home]]
+- Library
+ - [[Flow|Library-flow]]
+ - [[How to embed it|Embedding-the-library]]
