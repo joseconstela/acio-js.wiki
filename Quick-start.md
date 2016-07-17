@@ -36,6 +36,8 @@ The management panel is running in demo mode - as enabled in [settings.json](htt
 
 In the main menu, click ```Jobs``` and then ```Create a new job```. Fill the form with your job information. Use the following file contents for the job's code: https://github.com/joseconstela/acio-js-demo-tsp/blob/master/tsp.js
 
+Go back to the job's listing page and click on ```Start``` on your new job.
+
 # Executing the job
 
 # Collecting results
