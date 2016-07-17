@@ -1,4 +1,4 @@
-This document guides you to setup all Acio.js components and get the first result for a sample job.
+This document guides you on how to setup all Acio.js components and get the first result for a sample job.
 
 # Dependencies and start-up
 ## OSX & Linux
