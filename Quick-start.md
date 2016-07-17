@@ -45,3 +45,4 @@ At this moment, whenever a browser loads the library, and it points to your jobs
 The management panel already have the library embedded, so to make it start working simply visit the ```Demo``` page.
 
 # Collecting results
+Go to the jobs listing page, and click on ```See results```
