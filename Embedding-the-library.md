@@ -9,7 +9,17 @@
 
 # Debugging
 
-Acio.js library provides a method (```debug```) to set your own debugging handling function.
+Acio.js library provides a method ```debug``` to set your own debugging handling function.
+
+```
+<script>
+  aciojs.debug(function(debug) {
+    // debug.source
+    // debug.text
+    // debug.data
+  });
+</script>
+```
 
 The call for the function will contain one object as its only parameter, containing:
 
