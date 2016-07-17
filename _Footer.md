@@ -1,3 +1,1 @@
-Acio.js - MIT license
-[Jobs Server](https://github.com/joseconstela/acio-js)
-[Administration panel](https://github.com/joseconstela/acio-js-panel)
+[Acio.js](https://joseconstela.github.io/acio-js/) - [MIT license](https://github.com/joseconstela/acio-js/blob/master/LICENSE) - [Jobs Server](https://github.com/joseconstela/acio-js) - [Administration panel](https://github.com/joseconstela/acio-js-panel)
