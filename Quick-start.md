@@ -2,21 +2,27 @@ This document guides you to setup all Acio.js components and get the first resul
 
 ## OSX & Linux
 
-Clone Acio.js jobs server and the management panel repositories.
 ```
+# Clone Acio.js jobs server and the management panel repositories.
 mkdir ~/aciojs; cd ~/aciojs
 git clone git@github.com:joseconstela/acio-js.git
 git clone git@github.com:joseconstela/acio-js-panel.git
-```
 
-Install MeteorJS
-```
+# Install MeteorJS
 curl https://install.meteor.com/ | sh
+
+# Install the Jobs Server dependencies
+cd acio-js; npm install
 ```
 
-Install the Jobs Server dependencies
+All done, you can now start both applications.
+
 ```
-cd acio-js; npm install
+# For the jobs server, run:
+cd ~/aciojs/acio-js; npm start
+
+# For the management panel, run:
+cd ~/aciojs/acio-js-panel; meteor --settings settings.json
 ```
 
 ## Windows 
