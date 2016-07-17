@@ -1,6 +1,8 @@
-- [[Home|Home]]
-- Client (the js library)
+- [[Home]]
+ - [[Technology overview|wiki#technologies-overview]]
+- [[Client]] (the js library)
  - [[Flow|Library-flow]]
  - [[How to embed it|Embedding-the-library]]
  - [[Debugging|Embedding-the-library#debugging]]
-- [[Resources & readings|Resources-and-readings]]
+- [[Jobs Server]]
+- [[Resources and readings]]
