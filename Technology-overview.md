@@ -1,4 +1,3 @@
-## Technologies overview
 Following, an overview on what technologies Acio.js uses.
 
 **The administration panel** is a [MeteorJS](https://www.meteor.com/) application, a JavaScript framework to build realtime web applications with [MongoDB](https://www.mongodb.com/) as database.
