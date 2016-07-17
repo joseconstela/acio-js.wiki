@@ -30,7 +30,11 @@ cd ~/aciojs/acio-js-panel; meteor --settings settings.json
 Guide not available, yet.
 
 # Creating the first job
-Open the management panel in your browser. By default, MeteorJS should be running at [localhost:3000](http://localhost:3000)
+Open the management panel in your browser. By default, MeteorJS should be running at [localhost:3000](http://localhost:3000).
+
+The management panel is running in demo mode - as enabled in [settings.json](https://github.com/joseconstela/acio-js-panel/blob/master/settings.json) - so you can login automatically.
+
+In the main menu, click ```Jobs``` and then ```Create a new job```. Fill the form with your job information. Use the following file contents for the job's code: https://github.com/joseconstela/acio-js-demo-tsp/blob/master/tsp.js
 
 # Executing the job
 
