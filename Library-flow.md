@@ -9,3 +9,5 @@ This page describes what happens in the final user browser, when it loads a page
 5. The browser calls for `ready` method, indicating to Acio.js it can starts working. i.e. the final user has chosen to allow volunteer computing.
 6. Acio.js opens a socket connection with the jobs server.
 7. The library starts handling jobs by retrieving them from indexedDB and/or the jobs server and assigning them to each worker.
+
+![](https://github.com/joseconstela/acio-js/blob/gh-pages/images/library-flow.png)
