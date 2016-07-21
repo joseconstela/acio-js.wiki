@@ -1,23 +1,16 @@
 Note that Acio.js jobs are run inside Web Workers.
 
-http://www.html5rocks.com/en/tutorials/workers/basics/#toc-enviornment
+Due to their multi-threaded behavior, web workers:
 
-> Due to their multi-threaded behavior, web workers only has access to a subset of JavaScript's features:
-> 
-> - The navigator object
-> - The location object (read-only)
-> - XMLHttpRequest
-> - setTimeout()/clearTimeout() and setInterval()/clearInterval()
-> - The Application Cache
-> - Importing external scripts using the importScripts() method
-> - Spawning other web workers
-> 
-> Workers do NOT have access to:
-> 
-> - The DOM (it's not thread-safe)
-> - The window object
-> - The document object
-> - The parent object
+|Have access to  |Do not have access to   |
+|---|---|
+|The navigator object   |The DOM (it's not thread-safe)   |
+|The location object (read-only)   |The window object   |
+|XMLHttpRequest   |The document object   |
+|setTimeout()/clearTimeout() and setInterval()/clearInterval() |The parent object |
+|The Application Cache | |
+|Importing external scripts using the importScripts() method | |
+|Spawning other web workers | |
 
 Apart from the available functions listed above, AcioJS workers have access to:
 
@@ -25,6 +18,6 @@ Apart from the available functions listed above, AcioJS workers have access to:
 
 The following methods:
 
-- ```log(object)```
+- ```log(object)``` Sends a message back to the Acio.js debugger. See [[Embedding-the-library#debugging]]
 - ```extend(object, object)```
 - ```result(object, object)```
