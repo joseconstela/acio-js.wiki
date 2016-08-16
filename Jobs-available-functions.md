@@ -19,5 +19,4 @@ Apart from the available functions listed above, AcioJS workers have access to:
 The following methods:
 
 - ```log(object)``` Sends a message back to the Acio.js debugger. See [[Embedding-the-library#debugging]]
-- ```extend(object, object)```
 - ```result(object, object)```
